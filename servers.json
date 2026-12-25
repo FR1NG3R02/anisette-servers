@@ -1,0 +1,8 @@
+{
+  "servers": [
+    {
+      "name": "StikStore Anisette",
+      "address": "https://ani3.stikstore.app"
+    }
+  ]
+}
